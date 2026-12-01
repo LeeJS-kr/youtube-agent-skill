@@ -1,0 +1,484 @@
+[     0.0s] start 2026-12-01 21:11:06
+[     1.3s] *********************** WanGP v20.30 - Copyright (c) 2024-2026 DeepBeepMeep ************************
+[     7.1s] ****** Memory Management for the GPU Poor (mmgp 4.7.0) - Copyright (c) 2024-2026 DeepBeepMeep ******
+[     7.2s] [RAM] MMGP RAM Allocator: the RAM of freed CPU tensors goes back to the system
+[     7.2s] [VRAM] MMGP Optimized VRAM Allocator, spilling into RAM when VRAM is full
+[     7.5s] [Triton] Using WanGP's Prebuilt CUDA Helper (3.7.1.post27)
+[    17.3s] [INT8] Backend: WGPKernels (setting: auto).
+[    17.5s] [FP8] Backend: Triton; block-scaled weights: WGPKernels (16-bit activations) (setting: auto; FP8 tensor cores need an RTX 40xx or later GPU).
+[    17.5s] WanGP CLI Mode - Processing settings: E:\claude 3d\miss-talk-test\out\settings\queue_all.json
+[    17.5s] Output directory: E:\claude 3d\miss-talk-test\out
+[    17.5s] [load_settings] Loading settings from: E:\claude 3d\miss-talk-test\out\settings\queue_all.json
+[    17.5s] [load_settings] Loaded image: E:\claude 3d\miss-talk-test\A1_noveil.jpg
+[    17.5s] [load_settings] Using path: E:\claude 3d\miss-talk-test\miss_line.wav
+[    17.5s] The Number of Frames to generate (265) is greater than the Sliding Window Size (81), 4 Windows will be generated
+[    17.5s] [load_settings] Task 1/3 ready, ID: 1, model: infinitetalk
+[    17.5s] [load_settings] Loaded image: E:\claude 3d\miss-talk-test\D1_noveil.jpg
+[    17.5s] [load_settings] Using path: E:\claude 3d\miss-talk-test\miss_line.wav
+[    17.5s] The Number of Frames to generate (265) is greater than the Sliding Window Size (81), 4 Windows will be generated
+[    17.6s] [load_settings] Task 2/3 ready, ID: 2, model: infinitetalk
+[    17.6s] [load_settings] Loaded image: E:\claude 3d\miss-talk-test\A2_veil.jpg
+[    17.6s] [load_settings] Using path: E:\claude 3d\miss-talk-test\miss_line.wav
+[    17.6s] The Number of Frames to generate (265) is greater than the Sliding Window Size (81), 4 Windows will be generated
+[    17.6s] [load_settings] Task 3/3 ready, ID: 3, model: infinitetalk
+[    17.6s] Loaded 3 task(s)
+[    17.6s] [Task 1/3] A calm elegant woman in a bronze lace mask speaks softly to ...
+[    17.6s] The Number of Frames to generate (265) is greater than the Sliding Window Size (81), 4 Windows will be generated
+[    17.9s] Loading...
+[    17.9s]   [0/1] Loading - Preparing Models
+[    17.9s] Loading Model 'ckpts\wan2.1_image2video_480p_14B_quanto_mbf16_int8.safetensors' ...
+[    17.9s] Loading Module 'ckpts\wan2.1_infinitetalk_single_14B_quanto_mbf16_int8.safetensors' ...
+[    17.9s] Loading Text Encoder 'ckpts\umt5-xxl\models_t5_umt5-xxl-enc-quanto_int8.safetensors' ...
+[    25.6s]   [0/1] Loading - Preparing Models
+[    25.7s]   [0/3] Loading - Reading Weights Text Encoder Model
+[    25.7s]   [1/3] Loading - Preparing Weights Text Encoder Model
+[    26.4s]   [2/3] Loading - Applying Weights Text Encoder Model
+[    27.1s]   [3/3] Loading - Weights Loaded Text Encoder Model
+[    27.1s]   [0/3] Loading - Reading Weights
+[    27.1s]   [1/3] Loading - Preparing Weights
+[    27.1s]   [2/3] Loading - Applying Weights
+[    28.3s]   [3/3] Loading - Weights Loaded
+[    28.3s]   [0/3] Loading - Reading Weights
+[    28.3s]   [1/3] Loading - Preparing Weights
+[    28.3s]   [2/3] Loading - Applying Weights
+[    29.3s]   [3/3] Loading - Weights Loaded
+[    29.3s]   [0/2] Loading - Reading Configuration Transformer Model
+[    29.5s]   [1/2] Loading - Building Transformer Model
+[    29.6s]   [0/3] Loading - Reading Weights Transformer Model
+[    29.6s]   [1/3] Loading - Preparing Weights Transformer Model
+[    29.7s]   [0/3] Loading - Reading Weights Transformer 2 Model
+[    29.7s]   [1/3] Loading - Preparing Weights Transformer 2 Model
+[    30.5s]   [2/3] Loading - Applying Weights Transformer Model
+[    30.5s]   [3/3] Loading - Weights Loaded Transformer Model
+[    30.5s] CUDA Graphs are not supported for this Model
+[    30.5s] ********************* Applying MMGP Memory Profile 4 - LowRAM_LowVRAM (v4.7.0) *********************
+[    34.6s]   [0/16] Loading - Preparing Transformer Model
+[    34.6s]   [1/16] Loading - Scanning Sizes Transformer Model
+[    34.6s]   [2/16] Loading - Preparing VAE Model
+[    34.6s]   [3/16] Loading - Scanning Sizes VAE Model
+[    34.7s]   [4/16] Loading - Preparing Text Encoder Model
+[    34.7s]   [5/16] Loading - Scanning Sizes Text Encoder Model
+[    34.7s]   [6/16] Loading - Preparing Text Encoder 2 Model
+[    34.7s]   [7/16] Loading - Scanning Sizes Text Encoder 2 Model
+[    34.7s]   [8/16] Loading - Hooks and LoRA Slots Transformer Model
+[    34.7s] Hooked to model 'transformer' (WanModel)
+[    34.8s]   [9/16] Loading - Finalization Transformer Model
+[    34.8s] Async loading plan for model 'transformer' : base size of 9.99 MB will be preloaded with a 442.85 MB async shuttle, prefetch window 1
+[    34.8s] Hooked to model 'vae' (WanVAE_)
+[    34.8s]   [10/16] Loading - Hooks and LoRA Slots VAE Model
+[    34.8s]   [11/16] Loading - Finalization VAE Model
+[    34.8s] Async loading plan for model 'vae' : 242.03 MB will be preloaded (base size of 8.20 MB + 100.0% of recurrent layers data + 64.00 MB of other blocks) with a 104.64 MB async shuttle, prefetch window 2
+[    34.9s]   [12/16] Loading - Hooks and LoRA Slots Text Encoder Model
+[    34.9s] Hooked to model 'text_encoder' (T5Encoder)
+[    34.9s]   [13/16] Loading - Finalization Text Encoder Model
+[    34.9s] Async loading plan for model 'text_encoder' : base size of 0.43 MB will be preloaded with a 184.08 MB async circular shuttle, prefetch window 1
+[    34.9s]   [14/16] Loading - Hooks and LoRA Slots Text Encoder 2 Model
+[    34.9s] Hooked to model 'text_encoder_2' (XLMRobertaCLIP)
+[    34.9s]   [15/16] Loading - Finalization Text Encoder 2 Model
+[    34.9s] Async loading plan for model 'text_encoder_2' : base size of 4.89 MB will be preloaded with a 1200.70 MB async shuttle, prefetch window 1
+[    35.4s] Staging ring of 3605.1 MB for the blocks that are not pinned (largest 1201.7 MB)
+[    35.4s] Pinning data of 'transformer' to reserved RAM
+[    50.4s]   [71/132] Loading - Pinning Model Transformer to Reserved RAM
+[    61.1s] The whole model was pinned to reserved RAM: 132 large blocks spread across 18316.37 MB
+[    61.7s]   [16/16] Loading - Finalization
+[    61.9s]   Model Loaded
+[    61.9s] Lora 'loras\wan_i2v\Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors' was loaded in model 'models.wan.modules.model'
+[    63.6s] 'loras\wan_i2v\Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors' was pinned entirely to reserved RAM: 3 large blocks spread across 707.05 MB
+[    70.7s]   [0/1] Prompt 1/3, Sliding Window 1/4 - Encoding Prompt
+[    70.7s]   [0/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 0.0s
+[    72.2s]   [0/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 1.5s
+[    72.5s]   [1/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 1.5s / 35.9s
+[    72.9s]   [4/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 1.9s / 11.2s
+[    73.2s]   [5/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 2.2s / 10.7s
+[    73.6s]   [6/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 2.6s / 10.3s
+[    74.0s]   [7/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 3.0s / 10.1s
+[    74.3s]   [8/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 3.3s / 9.9s
+[    74.7s]   [9/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 3.7s / 9.7s
+[    75.0s]   [10/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 4.0s / 9.6s
+[    75.4s]   [11/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 4.4s / 9.5s
+[    75.7s]   [12/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 4.7s / 9.5s
+[    76.1s]   [13/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 5.1s / 9.4s
+[    76.5s]   [14/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 5.5s / 9.3s
+[    76.8s]   [15/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 5.8s / 9.3s
+[    77.2s]   [16/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 6.2s / 9.3s
+[    77.5s]   [17/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 6.5s / 9.2s
+[    77.9s]   [18/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 6.9s / 9.2s
+[    78.2s]   [19/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 7.3s / 9.2s
+[    78.6s]   [20/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 7.6s / 9.1s
+[    79.0s]   [21/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 8.0s / 9.1s
+[    79.3s]   [22/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 8.3s / 9.1s
+[    79.4s]   [23/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 8.7s / 9.1s
+[    79.7s]   [24/24] Prompt 1/3, Sliding Window 1/4 - Encoding Text Prompt | 9.0s / 9.0s
+[    79.7s]   [0/1] Prompt 1/3, Sliding Window 1/4 - Preparing Conditioning
+[    79.7s]   [0/1] Prompt 1/3, Sliding Window 1/4 - Preparing Image and Video Conditioning
+[    85.5s]   [0/1] Prompt 1/3, Sliding Window 1/4 - VAE Encoding
+[    88.4s]   [0/1] Prompt 1/3, Sliding Window 1/4 - Encoding Image Features
+[    88.6s] [Kernels] LoRA Output: WanGP Triton (fast).
+[    88.7s] [Kernels] Segmented Norm Modulation: WanGP Triton (fast).
+[   104.5s]   [0/4] Prompt 1/3, Sliding Window 1/4 - Denoising | 32.7s
+[   120.4s]   [1/4] Prompt 1/3, Sliding Window 1/4 - Denoising | 48.5s / 1m 52s
+[   135.6s]   [1/4] Prompt 1/3, Sliding Window 1/4 - Denoising | 1m 03s / 1m 52s
+[   151.1s]   [2/4] Prompt 1/3, Sliding Window 1/4 - Denoising | 1m 19s / 1m 52s
+[   166.9s]   [3/4] Prompt 1/3, Sliding Window 1/4 - Denoising | 1m 35s / 1m 52s
+[   182.3s]   [3/4] Prompt 1/3, Sliding Window 1/4 - Denoising | 1m 50s / 1m 52s
+[   183.5s] 100%|██████████| 4/4 [01:35<00:00, 23.83s/it]
+[   183.5s] 100%|██████████| 4/4 [01:35<00:00, 23.78s/it]
+[   183.6s]   [4/4] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 52s / 1m 52s
+[   183.7s]   [0/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 52s
+[   183.7s] [WanGP][Triton] Preparing _causal_pad_kernel (compiling, please wait)...
+[   184.5s] [WanGP][Triton] Compiled _causal_pad_kernel [fp16 T=dynamic H=dynamic W=dynamic C=dynamic BLOCK_C=16 BLOCK_P=256] in 746 ms; configuration: num_warps=4 num_stages=3.
+[   184.7s]   [0/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 54s
+[   184.8s]   [1/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 54s / 2m 16s
+[   184.8s] [WanGP][Triton] Preparing _causal_pad_kernel (compiling, please wait)...
+[   185.0s] [WanGP][Triton] Compiled _causal_pad_kernel [fp16 T=dynamic H=dynamic W=dynamic C=dynamic BLOCK_C=512 BLOCK_P=8] in 283 ms; configuration: num_warps=4 num_stages=3.
+[   185.2s] [WanGP][Triton] Preparing _causal_pad_kernel (compiling and tuning, please wait)...
+[   186.1s] [WanGP][Triton] Compiled _causal_pad_kernel in 0.94 s; winner: (2048, 4).
+[   186.1s]   [1/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 55s / 2m 16s
+[   186.5s]   [2/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 55s / 2m 19s
+[   186.9s]   [7/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 55s / 2m 01s
+[   187.3s]   [8/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 56s / 2m 01s
+[   187.7s]   [9/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 56s / 2m 01s
+[   188.1s]   [10/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 57s / 2m 01s
+[   188.5s]   [11/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 57s / 2m 01s
+[   188.9s]   [12/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 57s / 2m 01s
+[   189.3s]   [13/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 58s / 2m 01s
+[   189.7s]   [14/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 58s / 2m 01s
+[   190.1s]   [15/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 59s / 2m 01s
+[   190.5s]   [16/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 59s / 2m 01s
+[   190.9s]   [17/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 1m 59s / 2m 01s
+[   191.3s]   [18/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 2m 00s / 2m 01s
+[   191.7s]   [19/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 2m 00s / 2m 01s
+[   192.0s]   [20/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 2m 01s / 2m 01s
+[   194.0s]   [21/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 2m 01s / 2m 01s
+[   194.0s]   [21/21] Prompt 1/3, Sliding Window 1/4 - VAE Decoding | 2m 03s / 2m 03s
+[   196.5s]   [0/1] Prompt 1/3, Sliding Window 1/4 - Saving File A1_noveil_talk.mp4
+[   197.1s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A1_noveil_talk.mp4
+[   197.1s]   [0/1] Prompt 1/3, Sliding Window 2/4 - Encoding Prompt
+[   197.1s]   [0/1] Prompt 1/3, Sliding Window 2/4 - Preparing Image and Video Conditioning
+[   200.5s]   [0/1] Prompt 1/3, Sliding Window 2/4 - VAE Encoding
+[   202.9s]   [0/1] Prompt 1/3, Sliding Window 2/4 - Encoding Image Features
+[   218.2s]   [0/4] Prompt 1/3, Sliding Window 2/4 - Denoising | 20.1s
+[   233.4s]   [1/4] Prompt 1/3, Sliding Window 2/4 - Denoising | 35.3s / 1m 33s
+[   249.3s]   [2/4] Prompt 1/3, Sliding Window 2/4 - Denoising | 51.2s / 1m 32s
+[   265.0s]   [2/4] Prompt 1/3, Sliding Window 2/4 - Denoising | 1m 06s / 1m 32s
+[   280.7s]   [3/4] Prompt 1/3, Sliding Window 2/4 - Denoising | 1m 22s / 1m 31s
+[   288.2s] 100%|██████████| 4/4 [01:25<00:00, 21.18s/it]
+[   288.2s] 100%|██████████| 4/4 [01:25<00:00, 21.28s/it]
+[   288.2s]   [4/4] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 31s / 1m 31s
+[   288.9s]   [0/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 31s
+[   289.3s]   [7/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 31s / 1m 33s
+[   289.7s]   [8/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 32s / 1m 33s
+[   290.0s]   [9/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 32s / 1m 34s
+[   290.4s]   [10/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 32s / 1m 34s
+[   290.8s]   [11/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 33s / 1m 35s
+[   291.2s]   [12/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 33s / 1m 35s
+[   291.6s]   [13/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 34s / 1m 35s
+[   292.0s]   [14/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 34s / 1m 36s
+[   292.4s]   [15/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 34s / 1m 36s
+[   292.8s]   [16/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 35s / 1m 36s
+[   293.1s]   [17/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 35s / 1m 36s
+[   293.5s]   [18/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 36s / 1m 36s
+[   293.9s]   [19/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 36s / 1m 37s
+[   294.3s]   [20/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 36s / 1m 37s
+[   296.2s]   [21/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 37s / 1m 37s
+[   296.2s]   [21/21] Prompt 1/3, Sliding Window 2/4 - VAE Decoding | 1m 39s / 1m 39s
+[   297.3s]   [0/1] Prompt 1/3, Sliding Window 2/4 - Saving File A1_noveil_talk(2).mp4
+[   297.6s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A1_noveil_talk(2).mp4
+[   297.6s]   [0/1] Prompt 1/3, Sliding Window 3/4 - Encoding Prompt
+[   297.7s]   [0/1] Prompt 1/3, Sliding Window 3/4 - Preparing Image and Video Conditioning
+[   301.0s]   [0/1] Prompt 1/3, Sliding Window 3/4 - VAE Encoding
+[   303.4s]   [0/1] Prompt 1/3, Sliding Window 3/4 - Encoding Image Features
+[   319.3s]   [0/4] Prompt 1/3, Sliding Window 3/4 - Denoising | 20.6s
+[   335.2s]   [1/4] Prompt 1/3, Sliding Window 3/4 - Denoising | 36.5s / 1m 30s
+[   350.4s]   [2/4] Prompt 1/3, Sliding Window 3/4 - Denoising | 51.7s / 1m 31s
+[   365.9s]   [2/4] Prompt 1/3, Sliding Window 3/4 - Denoising | 1m 07s / 1m 31s
+[   381.3s]   [3/4] Prompt 1/3, Sliding Window 3/4 - Denoising | 1m 22s / 1m 32s
+[   392.2s] 100%|██████████| 4/4 [01:28<00:00, 22.60s/it]
+[   392.2s] 100%|██████████| 4/4 [01:28<00:00, 22.19s/it]
+[   392.3s]   [4/4] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 34s / 1m 34s
+[   393.0s]   [0/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 34s
+[   393.4s]   [7/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 35s / 1m 36s
+[   393.9s]   [8/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 35s / 1m 37s
+[   394.3s]   [9/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 36s / 1m 38s
+[   394.8s]   [10/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 36s / 1m 38s
+[   395.2s]   [11/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 37s / 1m 39s
+[   395.6s]   [12/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 37s / 1m 39s
+[   396.1s]   [13/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 38s / 1m 40s
+[   396.5s]   [14/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 38s / 1m 40s
+[   396.9s]   [15/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 38s / 1m 40s
+[   397.4s]   [16/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 39s / 1m 40s
+[   397.8s]   [17/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 39s / 1m 40s
+[   398.2s]   [18/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 40s / 1m 41s
+[   398.7s]   [19/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 40s / 1m 41s
+[   399.1s]   [20/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 41s / 1m 41s
+[   401.3s]   [21/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 41s / 1m 41s
+[   401.3s]   [21/21] Prompt 1/3, Sliding Window 3/4 - VAE Decoding | 1m 43s / 1m 43s
+[   402.3s]   [0/1] Prompt 1/3, Sliding Window 3/4 - Saving File A1_noveil_talk(3).mp4
+[   402.5s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A1_noveil_talk(3).mp4
+[   402.6s]   [0/1] Prompt 1/3, Sliding Window 4/4 - Encoding Prompt
+[   402.6s]   [0/1] Prompt 1/3, Sliding Window 4/4 - Preparing Image and Video Conditioning
+[   404.3s]   [0/1] Prompt 1/3, Sliding Window 4/4 - VAE Encoding
+[   407.0s]   [0/1] Prompt 1/3, Sliding Window 4/4 - Encoding Image Features
+[   407.3s] [WanGP][Triton] Preparing _pack (compiling, please wait)...
+[   407.6s] [WanGP][Triton] Compiled _pack [i16/i8/fp32 N=dynamic D=128] in 301 ms; configuration: num_warps=8 num_stages=3.
+[   407.8s] [WanGP][Triton] Preparing quant_per_block_int8_kernel (compiling, please wait)...
+[   408.2s] [WanGP][Triton] Compiled quant_per_block_int8_kernel [bf16/i8/fp32 C=128] in 395 ms; configuration: num_warps=4 num_stages=3.
+[   423.8s]   [1/4] Prompt 1/3, Sliding Window 4/4 - Denoising | 20.1s / 57.8s
+[   439.9s]   [2/4] Prompt 1/3, Sliding Window 4/4 - Denoising | 36.1s / 55.8s
+[   455.9s]   [3/4] Prompt 1/3, Sliding Window 4/4 - Denoising | 52.1s / 55.2s
+[   457.4s]   [4/4] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 54.9s / 54.9s
+[   457.4s] 100%|██████████| 4/4 [00:50<00:00, 12.49s/it]
+[   457.4s] 100%|██████████| 4/4 [00:50<00:00, 12.59s/it]
+[   458.2s]   [0/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 54.9s
+[   458.6s]   [7/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 55.6s / 56.3s
+[   459.1s]   [8/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 56.1s / 56.8s
+[   459.5s]   [9/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 56.5s / 57.2s
+[   460.0s]   [10/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 57.0s / 57.6s
+[   460.4s]   [11/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 57.4s / 57.9s
+[   460.8s]   [12/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 57.8s / 58.1s
+[   463.0s]   [13/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 58.3s / 58.3s
+[   463.0s]   [13/13] Prompt 1/3, Sliding Window 4/4 - VAE Decoding | 1m 00s / 1m 00s
+[   464.1s]   [0/1] Prompt 1/3, Sliding Window 4/4 - Saving File A1_noveil_talk(4).mp4
+[   464.3s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A1_noveil_talk(4).mp4
+[   464.3s]   Task 1 completed
+[   464.3s] [Task 2/3] A calm elegant woman in a bronze lace mask speaks softly to ...
+[   464.4s] The Number of Frames to generate (265) is greater than the Sliding Window Size (81), 4 Windows will be generated
+[   465.2s]   [0/1] Prompt 2/3, Sliding Window 1/4 - Encoding Prompt
+[   465.2s]   [0/1] Prompt 2/3, Sliding Window 1/4 - Preparing Image and Video Conditioning
+[   468.9s]   [0/1] Prompt 2/3, Sliding Window 1/4 - VAE Encoding
+[   471.1s]   [0/1] Prompt 2/3, Sliding Window 1/4 - Encoding Image Features
+[   486.5s]   [0/4] Prompt 2/3, Sliding Window 1/4 - Denoising | 20.2s
+[   502.0s]   [1/4] Prompt 2/3, Sliding Window 1/4 - Denoising | 35.7s / 1m 41s
+[   517.4s]   [1/4] Prompt 2/3, Sliding Window 1/4 - Denoising | 51.1s / 1m 41s
+[   532.8s]   [2/4] Prompt 2/3, Sliding Window 1/4 - Denoising | 1m 06s / 1m 41s
+[   548.3s]   [3/4] Prompt 2/3, Sliding Window 1/4 - Denoising | 1m 21s / 1m 41s
+[   563.6s]   [3/4] Prompt 2/3, Sliding Window 1/4 - Denoising | 1m 37s / 1m 41s
+[   566.1s] 100%|██████████| 4/4 [01:35<00:00, 23.74s/it]
+[   566.1s] 100%|██████████| 4/4 [01:35<00:00, 23.75s/it]
+[   566.2s]   [4/4] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 40s / 1m 40s
+[   566.9s]   [0/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 41s
+[   567.4s]   [7/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 41s / 1m 43s
+[   567.8s]   [8/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 42s / 1m 44s
+[   568.2s]   [9/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 42s / 1m 44s
+[   568.7s]   [10/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 43s / 1m 45s
+[   569.1s]   [11/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 43s / 1m 45s
+[   569.5s]   [12/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 43s / 1m 46s
+[   570.0s]   [13/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 44s / 1m 46s
+[   570.4s]   [14/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 44s / 1m 46s
+[   570.9s]   [15/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 45s / 1m 46s
+[   571.3s]   [16/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 45s / 1m 47s
+[   571.7s]   [17/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 46s / 1m 47s
+[   572.2s]   [18/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 46s / 1m 47s
+[   572.6s]   [19/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 47s / 1m 47s
+[   573.1s]   [20/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 47s / 1m 47s
+[   575.2s]   [21/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 47s / 1m 47s
+[   575.2s]   [21/21] Prompt 2/3, Sliding Window 1/4 - VAE Decoding | 1m 50s / 1m 50s
+[   576.1s]   [0/1] Prompt 2/3, Sliding Window 1/4 - Saving File D1_noveil_talk.mp4
+[   576.3s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\D1_noveil_talk.mp4
+[   576.4s]   [0/1] Prompt 2/3, Sliding Window 2/4 - Encoding Prompt
+[   576.4s]   [0/1] Prompt 2/3, Sliding Window 2/4 - Preparing Image and Video Conditioning
+[   580.1s]   [0/1] Prompt 2/3, Sliding Window 2/4 - VAE Encoding
+[   582.7s]   [0/1] Prompt 2/3, Sliding Window 2/4 - Encoding Image Features
+[   598.2s]   [0/4] Prompt 2/3, Sliding Window 2/4 - Denoising | 20.7s
+[   613.7s]   [1/4] Prompt 2/3, Sliding Window 2/4 - Denoising | 36.1s / 1m 41s
+[   629.0s]   [1/4] Prompt 2/3, Sliding Window 2/4 - Denoising | 51.4s / 1m 41s
+[   644.5s]   [2/4] Prompt 2/3, Sliding Window 2/4 - Denoising | 1m 06s / 1m 41s
+[   659.9s]   [3/4] Prompt 2/3, Sliding Window 2/4 - Denoising | 1m 22s / 1m 41s
+[   675.3s]   [3/4] Prompt 2/3, Sliding Window 2/4 - Denoising | 1m 37s / 1m 41s
+[   677.8s] 100%|██████████| 4/4 [01:34<00:00, 23.74s/it]
+[   677.8s]   [4/4] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 41s / 1m 41s
+[   678.6s]   [0/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 41s
+[   679.0s]   [7/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 42s / 1m 43s
+[   679.5s]   [8/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 42s / 1m 44s
+[   679.9s]   [9/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 43s / 1m 45s
+[   680.3s]   [10/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 43s / 1m 45s
+[   680.8s]   [11/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 43s / 1m 46s
+[   681.2s]   [12/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 44s / 1m 46s
+[   681.6s]   [13/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 44s / 1m 46s
+[   682.1s]   [14/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 45s / 1m 47s
+[   682.5s]   [15/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 45s / 1m 47s
+[   683.0s]   [16/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 46s / 1m 47s
+[   683.4s]   [17/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 46s / 1m 47s
+[   683.8s]   [18/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 47s / 1m 47s
+[   684.3s]   [19/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 47s / 1m 48s
+[   684.7s]   [20/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 47s / 1m 48s
+[   686.9s]   [21/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 48s / 1m 48s
+[   686.9s]   [21/21] Prompt 2/3, Sliding Window 2/4 - VAE Decoding | 1m 50s / 1m 50s
+[   688.0s]   [0/1] Prompt 2/3, Sliding Window 2/4 - Saving File D1_noveil_talk(2).mp4
+[   688.3s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\D1_noveil_talk(2).mp4
+[   688.3s]   [0/1] Prompt 2/3, Sliding Window 3/4 - Encoding Prompt
+[   688.4s]   [0/1] Prompt 2/3, Sliding Window 3/4 - Preparing Image and Video Conditioning
+[   692.1s]   [0/1] Prompt 2/3, Sliding Window 3/4 - VAE Encoding
+[   694.7s]   [0/1] Prompt 2/3, Sliding Window 3/4 - Encoding Image Features
+[   710.2s]   [0/4] Prompt 2/3, Sliding Window 3/4 - Denoising | 20.8s
+[   725.7s]   [1/4] Prompt 2/3, Sliding Window 3/4 - Denoising | 36.2s / 1m 42s
+[   741.1s]   [1/4] Prompt 2/3, Sliding Window 3/4 - Denoising | 51.6s / 1m 42s
+[   756.6s]   [2/4] Prompt 2/3, Sliding Window 3/4 - Denoising | 1m 07s / 1m 41s
+[   772.1s]   [3/4] Prompt 2/3, Sliding Window 3/4 - Denoising | 1m 22s / 1m 41s
+[   787.5s]   [3/4] Prompt 2/3, Sliding Window 3/4 - Denoising | 1m 37s / 1m 41s
+[   789.9s] 100%|██████████| 4/4 [01:35<00:00, 23.79s/it]
+[   789.9s]   [4/4] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 41s / 1m 41s
+[   789.9s] 100%|██████████| 4/4 [01:35<00:00, 23.80s/it]
+[   790.7s]   [0/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 41s
+[   791.2s]   [7/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 42s / 1m 43s
+[   791.6s]   [8/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 42s / 1m 44s
+[   792.1s]   [9/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 43s / 1m 45s
+[   792.5s]   [10/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 43s / 1m 46s
+[   792.9s]   [11/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 44s / 1m 46s
+[   793.4s]   [12/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 44s / 1m 46s
+[   793.8s]   [13/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 45s / 1m 47s
+[   794.3s]   [14/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 45s / 1m 47s
+[   794.7s]   [15/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 45s / 1m 47s
+[   795.1s]   [16/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 46s / 1m 47s
+[   795.6s]   [17/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 46s / 1m 48s
+[   796.0s]   [18/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 47s / 1m 48s
+[   796.5s]   [19/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 47s / 1m 48s
+[   796.9s]   [20/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 48s / 1m 48s
+[   799.1s]   [21/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 48s / 1m 48s
+[   799.1s]   [21/21] Prompt 2/3, Sliding Window 3/4 - VAE Decoding | 1m 50s / 1m 50s
+[   800.1s]   [0/1] Prompt 2/3, Sliding Window 3/4 - Saving File D1_noveil_talk(3).mp4
+[   800.4s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\D1_noveil_talk(3).mp4
+[   800.4s]   [0/1] Prompt 2/3, Sliding Window 4/4 - Encoding Prompt
+[   800.5s]   [0/1] Prompt 2/3, Sliding Window 4/4 - Preparing Image and Video Conditioning
+[   802.1s]   [0/1] Prompt 2/3, Sliding Window 4/4 - VAE Encoding
+[   804.7s]   [0/1] Prompt 2/3, Sliding Window 4/4 - Encoding Image Features
+[   820.8s]   [1/4] Prompt 2/3, Sliding Window 4/4 - Denoising | 19.2s / 54.6s
+[   836.9s]   [2/4] Prompt 2/3, Sliding Window 4/4 - Denoising | 35.2s / 54.2s
+[   852.9s]   [3/4] Prompt 2/3, Sliding Window 4/4 - Denoising | 51.3s / 54.1s
+[   854.4s] 100%|██████████| 4/4 [00:49<00:00, 12.40s/it]
+[   854.4s] 100%|██████████| 4/4 [00:49<00:00, 12.41s/it]
+[   854.5s]   [4/4] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 54.0s / 54.0s
+[   855.2s]   [0/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 54.1s
+[   855.6s]   [7/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 54.8s / 55.4s
+[   856.1s]   [8/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 55.2s / 56.0s
+[   856.5s]   [9/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 55.7s / 56.4s
+[   857.0s]   [10/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 56.1s / 56.7s
+[   857.4s]   [11/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 56.6s / 57.0s
+[   857.8s]   [12/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 57.0s / 57.2s
+[   860.0s]   [13/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 57.4s / 57.4s
+[   860.0s]   [13/13] Prompt 2/3, Sliding Window 4/4 - VAE Decoding | 59.6s / 59.6s
+[   861.0s]   [0/1] Prompt 2/3, Sliding Window 4/4 - Saving File D1_noveil_talk(4).mp4
+[   861.3s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\D1_noveil_talk(4).mp4
+[   861.3s]   Task 2 completed
+[   861.3s] [Task 3/3] A calm elegant woman in a bronze lace mask speaks softly to ...
+[   861.3s] The Number of Frames to generate (265) is greater than the Sliding Window Size (81), 4 Windows will be generated
+[   862.1s]   [0/1] Prompt 3/3, Sliding Window 1/4 - Encoding Prompt
+[   862.2s]   [0/1] Prompt 3/3, Sliding Window 1/4 - Preparing Image and Video Conditioning
+[   865.9s]   [0/1] Prompt 3/3, Sliding Window 1/4 - VAE Encoding
+[   868.0s]   [0/1] Prompt 3/3, Sliding Window 1/4 - Encoding Image Features
+[   883.5s]   [0/4] Prompt 3/3, Sliding Window 1/4 - Denoising | 20.2s
+[   899.0s]   [1/4] Prompt 3/3, Sliding Window 1/4 - Denoising | 35.7s / 1m 41s
+[   914.4s]   [1/4] Prompt 3/3, Sliding Window 1/4 - Denoising | 51.1s / 1m 41s
+[   929.9s]   [2/4] Prompt 3/3, Sliding Window 1/4 - Denoising | 1m 06s / 1m 41s
+[   945.5s]   [3/4] Prompt 3/3, Sliding Window 1/4 - Denoising | 1m 22s / 1m 41s
+[   960.9s]   [3/4] Prompt 3/3, Sliding Window 1/4 - Denoising | 1m 37s / 1m 41s
+[   963.3s]   [4/4] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 41s / 1m 41s
+[   963.3s] 100%|██████████| 4/4 [01:35<00:00, 23.81s/it]
+[   964.1s]   [0/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 41s
+[   964.6s]   [7/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 42s / 1m 43s
+[   965.0s]   [8/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 42s / 1m 44s
+[   965.5s]   [9/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 42s / 1m 45s
+[   965.9s]   [10/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 43s / 1m 45s
+[   966.3s]   [11/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 43s / 1m 46s
+[   966.8s]   [12/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 44s / 1m 46s
+[   967.2s]   [13/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 44s / 1m 46s
+[   967.7s]   [14/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 45s / 1m 47s
+[   968.1s]   [15/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 45s / 1m 47s
+[   968.6s]   [16/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 46s / 1m 47s
+[   969.0s]   [17/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 46s / 1m 47s
+[   969.4s]   [18/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 46s / 1m 47s
+[   969.9s]   [19/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 47s / 1m 47s
+[   970.3s]   [20/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 47s / 1m 48s
+[   972.5s]   [21/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 48s / 1m 48s
+[   972.5s]   [21/21] Prompt 3/3, Sliding Window 1/4 - VAE Decoding | 1m 50s / 1m 50s
+[   973.4s]   [0/1] Prompt 3/3, Sliding Window 1/4 - Saving File A2_veil_talk.mp4
+[   973.6s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A2_veil_talk.mp4
+[   973.6s]   [0/1] Prompt 3/3, Sliding Window 2/4 - Encoding Prompt
+[   973.7s]   [0/1] Prompt 3/3, Sliding Window 2/4 - Preparing Image and Video Conditioning
+[   977.4s]   [0/1] Prompt 3/3, Sliding Window 2/4 - VAE Encoding
+[   980.1s]   [0/1] Prompt 3/3, Sliding Window 2/4 - Encoding Image Features
+[   995.6s]   [0/4] Prompt 3/3, Sliding Window 2/4 - Denoising | 20.9s
+[  1011.2s]   [1/4] Prompt 3/3, Sliding Window 2/4 - Denoising | 36.4s / 1m 42s
+[  1026.6s]   [1/4] Prompt 3/3, Sliding Window 2/4 - Denoising | 51.8s / 1m 42s
+[  1042.1s]   [2/4] Prompt 3/3, Sliding Window 2/4 - Denoising | 1m 07s / 1m 42s
+[  1057.6s]   [3/4] Prompt 3/3, Sliding Window 2/4 - Denoising | 1m 22s / 1m 41s
+[  1073.0s]   [3/4] Prompt 3/3, Sliding Window 2/4 - Denoising | 1m 38s / 1m 41s
+[  1075.5s] 100%|██████████| 4/4 [01:35<00:00, 23.83s/it]
+[  1075.5s] 100%|██████████| 4/4 [01:35<00:00, 23.84s/it]
+[  1075.6s]   [4/4] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 41s / 1m 41s
+[  1076.3s]   [0/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 41s
+[  1076.7s]   [7/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 42s / 1m 44s
+[  1077.2s]   [8/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 43s / 1m 45s
+[  1077.6s]   [9/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 43s / 1m 45s
+[  1078.1s]   [10/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 44s / 1m 46s
+[  1078.5s]   [11/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 44s / 1m 46s
+[  1078.9s]   [12/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 44s / 1m 47s
+[  1079.4s]   [13/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 45s / 1m 47s
+[  1079.8s]   [14/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 45s / 1m 47s
+[  1080.3s]   [15/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 46s / 1m 47s
+[  1080.7s]   [16/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 46s / 1m 48s
+[  1081.1s]   [17/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 47s / 1m 48s
+[  1081.6s]   [18/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 47s / 1m 48s
+[  1082.0s]   [19/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 47s / 1m 48s
+[  1082.5s]   [20/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 48s / 1m 48s
+[  1084.7s]   [21/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 48s / 1m 48s
+[  1084.7s]   [21/21] Prompt 3/3, Sliding Window 2/4 - VAE Decoding | 1m 51s / 1m 51s
+[  1085.8s]   [0/1] Prompt 3/3, Sliding Window 2/4 - Saving File A2_veil_talk(2).mp4
+[  1086.0s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A2_veil_talk(2).mp4
+[  1086.0s]   [0/1] Prompt 3/3, Sliding Window 3/4 - Encoding Prompt
+[  1086.1s]   [0/1] Prompt 3/3, Sliding Window 3/4 - Preparing Image and Video Conditioning
+[  1089.8s]   [0/1] Prompt 3/3, Sliding Window 3/4 - VAE Encoding
+[  1092.4s]   [0/1] Prompt 3/3, Sliding Window 3/4 - Encoding Image Features
+[  1108.0s]   [0/4] Prompt 3/3, Sliding Window 3/4 - Denoising | 20.8s
+[  1123.5s]   [1/4] Prompt 3/3, Sliding Window 3/4 - Denoising | 36.3s / 1m 42s
+[  1138.9s]   [1/4] Prompt 3/3, Sliding Window 3/4 - Denoising | 51.7s / 1m 42s
+[  1154.5s]   [2/4] Prompt 3/3, Sliding Window 3/4 - Denoising | 1m 07s / 1m 42s
+[  1170.0s]   [3/4] Prompt 3/3, Sliding Window 3/4 - Denoising | 1m 22s / 1m 41s
+[  1185.4s]   [3/4] Prompt 3/3, Sliding Window 3/4 - Denoising | 1m 38s / 1m 41s
+[  1187.9s] 100%|██████████| 4/4 [01:35<00:00, 23.83s/it]
+[  1187.9s] 100%|██████████| 4/4 [01:35<00:00, 23.84s/it]
+[  1187.9s]   [4/4] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 41s / 1m 41s
+[  1188.7s]   [0/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 41s
+[  1189.1s]   [7/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 42s / 1m 44s
+[  1189.6s]   [8/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 43s / 1m 44s
+[  1190.0s]   [9/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 43s / 1m 45s
+[  1190.4s]   [10/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 43s / 1m 46s
+[  1190.9s]   [11/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 44s / 1m 46s
+[  1191.3s]   [12/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 44s / 1m 47s
+[  1191.8s]   [13/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 45s / 1m 47s
+[  1192.2s]   [14/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 45s / 1m 47s
+[  1192.6s]   [15/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 46s / 1m 47s
+[  1193.1s]   [16/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 46s / 1m 48s
+[  1193.5s]   [17/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 47s / 1m 48s
+[  1194.0s]   [18/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 47s / 1m 48s
+[  1194.4s]   [19/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 47s / 1m 48s
+[  1194.8s]   [20/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 48s / 1m 48s
+[  1197.0s]   [21/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 48s / 1m 48s
+[  1197.0s]   [21/21] Prompt 3/3, Sliding Window 3/4 - VAE Decoding | 1m 50s / 1m 50s
+[  1198.1s]   [0/1] Prompt 3/3, Sliding Window 3/4 - Saving File A2_veil_talk(3).mp4
+[  1198.3s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A2_veil_talk(3).mp4
+[  1198.4s]   [0/1] Prompt 3/3, Sliding Window 4/4 - Encoding Prompt
+[  1198.4s]   [0/1] Prompt 3/3, Sliding Window 4/4 - Preparing Image and Video Conditioning
+[  1200.1s]   [0/1] Prompt 3/3, Sliding Window 4/4 - VAE Encoding
+[  1202.6s]   [0/1] Prompt 3/3, Sliding Window 4/4 - Encoding Image Features
+[  1218.8s]   [1/4] Prompt 3/3, Sliding Window 4/4 - Denoising | 19.2s / 54.8s
+[  1234.9s]   [2/4] Prompt 3/3, Sliding Window 4/4 - Denoising | 35.3s / 54.3s
+[  1251.0s]   [3/4] Prompt 3/3, Sliding Window 4/4 - Denoising | 51.4s / 54.2s
+[  1252.5s] 100%|██████████| 4/4 [00:49<00:00, 12.42s/it]
+[  1252.5s] 100%|██████████| 4/4 [00:49<00:00, 12.43s/it]
+[  1252.5s]   [4/4] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 54.1s / 54.1s
+[  1253.3s]   [0/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 54.2s
+[  1253.7s]   [7/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 54.9s / 55.5s
+[  1254.1s]   [8/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 55.4s / 56.1s
+[  1254.6s]   [9/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 55.8s / 56.5s
+[  1255.0s]   [10/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 56.2s / 56.8s
+[  1255.5s]   [11/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 56.7s / 57.1s
+[  1255.9s]   [12/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 57.1s / 57.4s
+[  1258.1s]   [13/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 57.6s / 57.6s
+[  1258.1s]   [13/13] Prompt 3/3, Sliding Window 4/4 - VAE Decoding | 59.7s / 59.7s
+[  1259.1s]   [0/1] Prompt 3/3, Sliding Window 4/4 - Saving File A2_veil_talk(4).mp4
+[  1259.4s] Video file saved to Path: E:\claude 3d\miss-talk-test\out\A2_veil_talk(4).mp4
+[  1259.4s]   Task 3 completed
+[  1259.5s] ==================================================
+[  1259.5s] Queue completed: 3/3 tasks in 20m 41s
+[  1264.8s] exit=0 total=1265s peak_gpu_mem=7221MiB (includes desktop use)
