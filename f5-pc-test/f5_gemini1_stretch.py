@@ -10,7 +10,9 @@ MIN_COMMA = 0.12   # gaps shorter than this are left alone (inside words)
 MIN_SENT = 0.50    # gaps at least this long are treated as sentence ends
 ADD_COMMA = 0.20   # extra seconds added to comma-length gaps
 ADD_SENT = 0.35    # extra seconds added to sentence-length gaps
-if len(sys.argv) == 3: ADD_COMMA, ADD_SENT = float(sys.argv[1]), float(sys.argv[2])
+if len(sys.argv) == 3:   # usage: python f5_gemini1_stretch.py ADD_COMMA ADD_SENT
+    ADD_COMMA, ADD_SENT = float(sys.argv[1]), float(sys.argv[2])
+    DST = os.path.join(H, f"f5_gemini1_stretch_{int(ADD_COMMA*100)}_{int(ADD_SENT*100)}.wav")
 a, sr = sf.read(SRC, dtype="float32"); fr = int(0.01 * sr); n = len(a) // fr
 rms = np.sqrt((a[: n * fr].reshape(n, fr) ** 2).mean(1)); sil = rms < THR
 gaps = []; i = 0
