@@ -10,9 +10,13 @@ MIN_COMMA = 0.12   # gaps shorter than this are left alone (inside words)
 MIN_SENT = 0.50    # gaps at least this long are treated as sentence ends
 ADD_COMMA = 0.20   # extra seconds added to comma-length gaps
 ADD_SENT = 0.35    # extra seconds added to sentence-length gaps
-if len(sys.argv) == 3:   # usage: python f5_gemini1_stretch.py ADD_COMMA ADD_SENT
+if len(sys.argv) >= 3:   # usage: python f5_gemini1_stretch.py ADD_COMMA ADD_SENT [SRC_WAV_NAME]
     ADD_COMMA, ADD_SENT = float(sys.argv[1]), float(sys.argv[2])
-    DST = os.path.join(H, f"f5_gemini1_stretch_{int(ADD_COMMA*100)}_{int(ADD_SENT*100)}.wav")
+    tag = ""
+    if len(sys.argv) == 5: MIN_SENT = float(sys.argv[4])   # natural sentence gaps get shorter at faster speed
+    if len(sys.argv) >= 4:
+        SRC = os.path.join(H, sys.argv[3]); tag = "_" + os.path.splitext(sys.argv[3])[0].replace("f5_gemini1_", "")
+    DST = os.path.join(H, f"f5_gemini1_stretch{tag}_{int(round(ADD_COMMA*100))}_{int(round(ADD_SENT*100))}.wav")
 a, sr = sf.read(SRC, dtype="float32"); fr = int(0.01 * sr); n = len(a) // fr
 rms = np.sqrt((a[: n * fr].reshape(n, fr) ** 2).mean(1)); sil = rms < THR
 gaps = []; i = 0
