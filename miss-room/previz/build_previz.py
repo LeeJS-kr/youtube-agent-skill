@@ -120,6 +120,9 @@ mx, my = 0.15, 1.15; mc = 0.82
 capsule("leg_L", (mx - 0.09, my, 0.05), (mx - 0.09, my, 0.88), 0.065, mc)
 capsule("leg_R", (mx + 0.09, my, 0.05), (mx + 0.09, my, 0.88), 0.065, mc)
 capsule("torso", (mx, my, 0.98), (mx, my, 1.38), 0.15, mc)
+# bust: modest C-D proportion, front = -Y
+sph("bust_L", (mx - 0.07, my - 0.105, 1.25), 0.072, mc, (1, 0.8, 0.95))
+sph("bust_R", (mx + 0.07, my - 0.105, 1.25), 0.072, mc, (1, 0.8, 0.95))
 capsule("hips", (mx - 0.07, my, 0.95), (mx + 0.07, my, 0.95), 0.12, mc)
 capsule("neck", (mx, my, 1.44), (mx, my, 1.51), 0.04, mc)
 sph("head", (mx, my, 1.585), 0.09, mc, (0.9, 1, 1.18))
