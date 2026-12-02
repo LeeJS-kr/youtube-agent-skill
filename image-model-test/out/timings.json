@@ -11,5 +11,18 @@
   "max_vram_gb": 1.96,
   "errors": [],
   "note": "max_vram = torch max_memory_allocated; group (block-level) offload of transformer+text_encoder, bf16, vae tiling"
+ },
+ "flux2-klein-4b": {
+  "model": "flux2-klein-4b",
+  "repo": "black-forest-labs/FLUX.2-klein-4B",
+  "steps": 4,
+  "guidance": 1.0,
+  "precision": "bf16",
+  "load_s": 167.2,
+  "avg_s": 67.2,
+  "n_images": 12,
+  "max_vram_gb": 7.95,
+  "errors": [],
+  "note": "max_vram = torch max_memory_allocated; group (block-level) offload of transformer+text_encoder, bf16, vae tiling"
  }
 }
