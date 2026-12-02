@@ -1,0 +1,40 @@
+{
+ "width": 768,
+ "height": 1376,
+ "seeds": [
+  11,
+  22
+ ],
+ "scenes": [
+  {
+   "id": "oen_s1",
+   "prompt": "Photorealistic cinematic documentary still, 35mm film look, muted colors, moody low light, vertical 9:16 composition, no text, no captions, no logos, no gore, no blood, no dead bodies, no recognizable real person, faces obscured or turned away. A 1990s Korean taxi with its roof sign lit, stopped at a dark Seoul curb at night, a woman seen from behind reaching for the rear door, rain on the street, documentary photo, 1994. Faces not visible. No readable text. No faces visible, no readable text."
+  },
+  {
+   "id": "oen_s2",
+   "prompt": "Photorealistic cinematic documentary still, 35mm film look, muted colors, moody low light, vertical 9:16 composition, no text, no captions, no logos, no gore, no blood, no dead bodies, no recognizable real person, faces obscured or turned away. View from the back seat of a 1990s taxi at night, the driver seen only as a dark shape from behind, his hands on the steering wheel, city lights blurred through the windshield, documentary photo. Face not visible. No readable text. No faces visible, no readable text."
+  },
+  {
+   "id": "oen_s7",
+   "prompt": "Photorealistic cinematic documentary still, 35mm film look, muted colors, moody low light, vertical 9:16 composition, no text, no captions, no logos, no gore, no blood, no dead bodies, no recognizable real person, faces obscured or turned away. A misty wooded hillside in rural Gyeonggi at dawn with police tape strung between trees, documentary photo, 1994. No people, No readable text. No faces visible, no readable text."
+  },
+  {
+   "id": "toka_s1",
+   "prompt": "Photorealistic cinematic documentary still, 35mm film look, muted colors, moody low light, vertical 9:16 composition, no text, no captions, no logos, no gore, no blood, no dead bodies, no recognizable real person, faces obscured or turned away. A dim industrial room in a small Japanese nuclear fuel plant with a steel tank, a faint eerie blue glow in the air, a stainless steel bucket on the floor, documentary photo, 1999. No people, No readable text. No faces visible, no readable text."
+  },
+  {
+   "id": "miss_O1",
+   "w": 1376,
+   "h": 768,
+   "ref": "longform/miss-scene-kit/kit-1202/v2/O1_takeout.png",
+   "prompt": "Photorealistic cinematic film still, 35mm film look, moody low light, horizontal 16:9 composition, no text, no captions, no logos. Medium-wide shot of a mysterious elegant woman archivist with a glamorous curvy figure, wearing an antique bronze filigree lace eye mask, deep crimson red lips, mouth closed, pearl drop earrings, long soft black wavy hair, fitted high-collar long-sleeve black satin dress, a crimson silk ribbon tied at her wrist, standing at the desk in three-quarter view, looking down as she lifts an old paper case file tied with a crimson ribbon out of an open cardboard document box, the box's lift-off lid lying beside it on the desk. a narrow dim archive room at night, tall metal shelves packed with old cardboard document boxes on both sides, a tall window on the left with warm moonlight, an old wooden desk with a green glass banker's lamp glowing, a stack of old paper folders, a wooden chair."
+  },
+  {
+   "id": "miss_T1",
+   "w": 1376,
+   "h": 768,
+   "ref": "longform/miss-scene-kit/kit-1202/v2/T1_page.png",
+   "prompt": "Photorealistic cinematic film still, 35mm film look, moody low light, horizontal 16:9 composition, no text, no captions, no logos. Medium-wide shot of a mysterious elegant woman archivist with a glamorous curvy figure, wearing an antique bronze filigree lace eye mask, deep crimson red lips, mouth closed, pearl drop earrings, long soft black wavy hair, fitted high-collar long-sleeve black satin dress, a crimson silk ribbon tied at her wrist, standing at the desk in three-quarter view, looking down as she turns one page of an open old paper case file on the desk, a red rubber stamp standing beside it. a narrow dim archive room at night, tall metal shelves packed with old cardboard document boxes on both sides, a tall window on the left with warm moonlight, an old wooden desk with a green glass banker's lamp glowing, a stack of old paper folders, a wooden chair."
+  }
+ ]
+}
