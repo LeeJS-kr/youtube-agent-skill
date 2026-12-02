@@ -1,0 +1,5 @@
+[1m[93m*********************** WanGP v20.30 - Copyright (c) 2024-2026 DeepBeepMeep ************************[0m
+[1m[95m****** Memory Management for the GPU Poor (mmgp 4.7.0) - Copyright (c) 2024-2026 DeepBeepMeep ******[0m
+[RAM] MMGP RAM Allocator: the RAM of freed CPU tensors goes back to the system
+[VRAM] MMGP Optimized VRAM Allocator, spilling into RAM when VRAM is full
+[Triton] Using WanGP's Prebuilt CUDA Helper (3.7.1.post27)

@@ -1,0 +1,18 @@
+[1m[93m*********************** WanGP v20.30 - Copyright (c) 2024-2026 DeepBeepMeep ************************[0m
+[1m[95m****** Memory Management for the GPU Poor (mmgp 4.7.0) - Copyright (c) 2024-2026 DeepBeepMeep ******[0m
+[RAM] MMGP RAM Allocator: the RAM of freed CPU tensors goes back to the system
+[VRAM] MMGP Optimized VRAM Allocator, spilling into RAM when VRAM is full
+[Triton] Using WanGP's Prebuilt CUDA Helper (3.7.1.post27)
+[INT8] Backend: WGPKernels (setting: auto).
+[FP8] Backend: Triton; block-scaled weights: WGPKernels (16-bit activations) (setting: auto; FP8 tensor cores need an RTX 40xx or later GPU).
+WanGP CLI Mode - Processing settings: E:/claude 3d/miss-talk-test/out/round2/settings/queue_round2.json
+Output directory: E:/claude 3d/miss-talk-test/out/round2
+[load_settings] Loading settings from: E:/claude 3d/miss-talk-test/out/round2/settings/queue_round2.json
+[load_settings] Loaded image: E:\claude 3d\miss-talk-test\A1_noveil.jpg
+[load_settings] Using path: E:\claude 3d\miss-talk-test\miss_line.wav
+[load_settings] Audio Guidance must be at least 1. for task #1. Skipping.
+[load_settings] Loaded image: E:\claude 3d\miss-talk-test\A1_noveil.jpg
+[load_settings] Using path: E:\claude 3d\miss-talk-test\out\round2\miss_line_m6dB.wav
+[load_settings] Audio Guidance must be at least 1. for task #2. Skipping.
+[ERROR] Audio Guidance must be at least 1.
+exit=1 total=15s
