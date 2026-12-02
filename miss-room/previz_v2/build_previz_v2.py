@@ -40,7 +40,7 @@ def fade(y): return max(0.04, min(1.0, 1.0 - (y - SH0) / 20.0))
 
 # ---------------- rectangular room X -1.6..1.6, Y -1..22, H 3.0 (front wall omitted) ----------------
 X0, X1, Y0, Y1, H = -1.6, 1.6, -1.0, 22.0, 3.0
-WYC, WW, sill, top = 1.4, 1.2, 0.9, 2.7; zc = (sill + top) / 2          # window on left wall, y 0.8..2.0
+WYC, WW, sill, top = 1.4, 1.2, 1.3, 2.7; zc = (sill + top) / 2          # window on left wall, y 0.8..2.0
 wy0, wy1 = WYC - WW / 2, WYC + WW / 2
 box("wall_left_a", (X0 - 0.05, (Y0 + wy0) / 2, H / 2), (0.1, wy0 - Y0, H), 0.15)
 box("wall_left_below", (X0 - 0.05, WYC, sill / 2), (0.1, WW, sill), 0.15)
@@ -153,10 +153,10 @@ def cam(name, loc, target, lens, ortho=None):
     if ortho: cd.type = 'ORTHO'; cd.ortho_scale = ortho
     o = bpy.data.objects.new(name, cd); o.location = loc
     o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler(); ROOM.objects.link(o); return o
-C = {"WIDE": cam("CAM_WIDE", (0.5, -3.6, 1.5), (-0.5, 4.0, 1.4), 28),
+C = {"WIDE": cam("CAM_WIDE", (-0.8, -3.6, 1.5), (-0.6, 3.5, 1.4), 28),
      "DESK_STAND": cam("CAM_DESK_STAND", (-0.8, -1.6, 1.4), (-0.7, 1.5, 1.15), 35),
      "DESK_SIT": cam("CAM_DESK_SIT", (-0.8, -1.3, 1.25), (-0.7, 1.5, 1.0), 35),
-     "HANDS": cam("CAM_HANDS", (-0.1, 0.0, 1.7), (-1.1, 1.2, 0.8), 40),
+     "HANDS": cam("CAM_HANDS", (-0.75, -0.2, 1.6), (-1.15, 1.35, 0.8), 40),
      "TOP": cam("TOP", (0, 3.5, 40), (0, 3.5, 0), 50, ortho=16.0)}
 C["TOP"].rotation_euler = (0, 0, 0)
 
