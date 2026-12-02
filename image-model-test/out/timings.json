@@ -67,5 +67,21 @@
   "errors": [],
   "seed": 11,
   "note": "attention = torch SDPA shim (flash-attn unavailable on Windows); native output snapped by official code to 1440x2560 / 2560x1440 (~3.7MP) then Lanczos-resized to requested size; transformers 4.57.1 pinned (hub version check bypassed, kernels disabled); load_s excludes 106s download; max_vram_gb = torch allocated peak"
+ },
+ "z-image-base": {
+  "model": "z-image-base",
+  "repo": "Tongyi-MAI/Z-Image (Base, Apache-2.0)",
+  "steps": 50,
+  "guidance": 4.0,
+  "cfg_normalization": false,
+  "negative_prompt": "(empty)",
+  "precision": "bf16",
+  "load_s": 20.0,
+  "avg_s": 142.8,
+  "n_images": 6,
+  "max_vram_gb": 1.96,
+  "errors": [],
+  "note": "max_vram = torch max_memory_allocated; group (block-level) offload of transformer+text_encoder, bf16, vae tiling; seed 11 only; first start crashed on pin_memory (cudaErrorAlreadyMapped, leftover process) and was rerun; load_s excludes ~17GB download",
+  "seed": 11
  }
 }
