@@ -1,0 +1,15 @@
+{
+ "z-image-turbo": {
+  "model": "z-image-turbo",
+  "repo": "Tongyi-MAI/Z-Image-Turbo",
+  "steps": 9,
+  "guidance": 0.0,
+  "precision": "bf16",
+  "load_s": 66.8,
+  "avg_s": 16.3,
+  "n_images": 12,
+  "max_vram_gb": 1.96,
+  "errors": [],
+  "note": "max_vram = torch max_memory_allocated; group (block-level) offload of transformer+text_encoder, bf16, vae tiling"
+ }
+}
