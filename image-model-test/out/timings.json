@@ -24,5 +24,17 @@
   "max_vram_gb": 7.95,
   "errors": [],
   "note": "max_vram = torch max_memory_allocated; group (block-level) offload of transformer+text_encoder, bf16, vae tiling"
+ },
+ "qwen-image-2512": {
+  "model": "qwen-image-2512",
+  "repo": "Qwen/Qwen-Image-2512 + unsloth/Qwen-Image-2512-GGUF Q4_K_M",
+  "steps": 50,
+  "true_cfg_scale": 4.0,
+  "precision": "GGUF Q4_K_M transformer, bf16 text encoder/vae",
+  "n_images": 0,
+  "status": "skipped",
+  "errors": [
+   "Too slow on RTX 3080 10GB with block-level offload: ~62 s/step at 768x1376 (true CFG = 2 passes), ~52 min per image at 50 steps, ~10 h for 12 images. Aborted after 23/50 steps of the first image (~24 min). Speed only; no OOM."
+  ]
  }
 }
