@@ -27,14 +27,21 @@
  },
  "qwen-image-2512": {
   "model": "qwen-image-2512",
-  "repo": "Qwen/Qwen-Image-2512 + unsloth/Qwen-Image-2512-GGUF Q4_K_M",
-  "steps": 50,
-  "true_cfg_scale": 4.0,
-  "precision": "GGUF Q4_K_M transformer, bf16 text encoder/vae",
-  "n_images": 0,
-  "status": "skipped",
-  "errors": [
-   "Too slow on RTX 3080 10GB with block-level offload: ~62 s/step at 768x1376 (true CFG = 2 passes), ~52 min per image at 50 steps, ~10 h for 12 images. Aborted after 23/50 steps of the first image (~24 min). Speed only; no OOM."
-  ]
+  "repo": "Qwen/Qwen-Image-2512 + unsloth GGUF Q4_K_M",
+  "steps": 8,
+  "true_cfg_scale": 1.0,
+  "precision": "GGUF Q4_K_M transformer, bf16 rest",
+  "lora": "lightx2v/Qwen-Image-2512-Lightning Qwen-Image-2512-Lightning-8steps-V1.0-bf16.safetensors (Apache-2.0)",
+  "load_s": 364.9,
+  "avg_s": 499.1,
+  "n_images": 2,
+  "max_vram_gb": 15.89,
+  "errors": [],
+  "note": "max_vram = torch max_memory_allocated; group (block-level) offload of transformer+text_encoder, bf16, vae tiling; only 2 images (oen_s2 768x1376, miss_O1 1376x768). max_vram_gb is torch allocated peak as measured by script (exceeds 10GB figure, likely counts streamed/offloaded blocks). Earlier no-LoRA 50-step true-CFG 4.0 attempt was ~52 min/image and was aborted.",
+  "per_image_s": {
+   "oen_s2_s11": 295.3,
+   "miss_O1_s11": 702.8
+  },
+  "seed": 11
  }
 }
