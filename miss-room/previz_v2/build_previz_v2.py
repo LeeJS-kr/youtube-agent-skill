@@ -154,8 +154,8 @@ def cam(name, loc, target, lens, ortho=None):
     o = bpy.data.objects.new(name, cd); o.location = loc
     o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler(); ROOM.objects.link(o); return o
 C = {"WIDE": cam("CAM_WIDE", (-0.4, -1.9, 1.5), (-0.7, 3.5, 1.4), 28),
-     "DESK_STAND": cam("CAM_DESK_STAND", (-0.8, -1.2, 1.35), (-0.7, 1.5, 1.15), 40),
-     "DESK_SIT": cam("CAM_DESK_SIT", (-0.8, -0.9, 1.25), (-0.7, 1.5, 0.98), 40),
+     "DESK_STAND": cam("CAM_DESK_STAND", (-0.8, -0.75, 1.4), (-0.7, 1.5, 1.28), 40),
+     "DESK_SIT": cam("CAM_DESK_SIT", (-0.8, -0.5, 1.25), (-0.7, 1.5, 0.98), 40),
      "HANDS": cam("CAM_HANDS", (-0.75, -0.2, 1.6), (-1.15, 1.35, 0.8), 40),
      "TOP": cam("TOP", (0, 3.5, 40), (0, 3.5, 0), 50, ortho=16.0)}
 C["TOP"].rotation_euler = (0, 0, 0)
