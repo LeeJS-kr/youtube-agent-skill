@@ -88,23 +88,23 @@ while y < Y1 - 0.5:
     k += 1; y += 1.0
 
 # ---------------- desk: long side against the window wall ----------------
-DW, DL = 0.75, 1.5                              # depth (X) and length (Y)
+DW, DL = 0.75, 2.4                              # depth (X) and length (Y)
 DX, DY, DZ = X0 + DW / 2, 1.4, 0.76
 box("desk_top", (DX, DY, DZ - 0.02), (DW, DL, 0.04), 0.42)
-for i, (x, yv) in enumerate([(-0.33, -0.7), (0.33, -0.7), (-0.33, 0.7), (0.33, 0.7)]):
+for i, (x, yv) in enumerate([(-0.33, -1.15), (0.33, -1.15), (-0.33, 1.15), (0.33, 1.15)]):
     box(f"desk_leg{i}", (DX + x, DY + yv, (DZ - 0.04) / 2), (0.05, 0.05, DZ - 0.04), 0.38)
-box("desk_apron", (DX + DW / 2 - 0.02, DY, DZ - 0.1), (0.02, 1.4, 0.12), 0.38)
+box("desk_apron", (DX + DW / 2 - 0.02, DY, DZ - 0.1), (0.02, 2.3, 0.12), 0.38)
 # Miss faces -X (toward the wall); her RIGHT = +Y.  Lamp: desk right end on window side; box: her right.
-LX, LY = X0 + 0.15, DY + 0.62
+LX, LY = X0 + 0.2, DY + 0.45
 cyl("lamp_base", (LX, LY, DZ + 0.015), 0.08, 0.03, 0.2); cyl("lamp_stem", (LX, LY, DZ + 0.15), 0.012, 0.28, 0.2)
 box("lamp_shade", (LX, LY - 0.03, DZ + 0.31), (0.12, 0.34, 0.07), 0.25)
-bx_, by_ = DX + 0.1, DY + 0.33
+bx_, by_ = DX + 0.05, DY + 0.95
 box("case_box", (bx_, by_, DZ + 0.14), (0.3, 0.4, 0.28), 0.62)
 box("case_lid", (bx_, by_ + 0.02, DZ + 0.35), (0.32, 0.42, 0.06), 0.72)
-box("folder", (DX + 0.02, DY, DZ + 0.006), (0.23, 0.3, 0.012), 0.8)
-box("ribbon_strip", (DX + 0.0, DY - 0.38, DZ + 0.004), (0.3, 0.04, 0.008), 0.9)
-cyl("ribbon_spool", (DX - 0.22, DY - 0.38, DZ + 0.015), 0.035, 0.03, 0.55)
-box("stamp_base", (DX + 0.22, DY - 0.15, DZ + 0.02), (0.05, 0.08, 0.04), 0.3); cyl("stamp_handle", (DX + 0.22, DY - 0.15, DZ + 0.06), 0.02, 0.05, 0.3)
+box("folder", (DX + 0.02, DY - 0.1, DZ + 0.006), (0.23, 0.3, 0.012), 0.8)
+box("ribbon_strip", (DX + 0.0, DY - 0.55, DZ + 0.004), (0.3, 0.04, 0.008), 0.9)
+cyl("ribbon_spool", (DX - 0.22, DY - 0.55, DZ + 0.015), 0.035, 0.03, 0.55)
+box("stamp_base", (DX + 0.22, DY - 0.32, DZ + 0.02), (0.05, 0.08, 0.04), 0.3); cyl("stamp_handle", (DX + 0.22, DY - 0.32, DZ + 0.06), 0.02, 0.05, 0.3)
 
 # ---------------- Miss (local frame: faces -Y; group rotated -90 deg so she faces -X) ----------------
 mc = 0.82
@@ -116,17 +116,17 @@ def torso(dz):
 def chair(lx, ly):
     box("chair_seat", (lx, ly, 0.46), (0.45, 0.45, 0.06), 0.3); box("chair_back", (lx, ly + 0.22, 0.8), (0.45, 0.05, 0.6), 0.3)
     cyl("chair_post", (lx, ly, 0.22), 0.03, 0.4, 0.3); box("chair_base", (lx, ly, 0.03), (0.5, 0.5, 0.04), 0.3)
-MX, MY = -0.52, DY
+MX, MY = -0.48, DY - 0.1
 def group(col, name):
-    e = bpy.data.objects.new(name, None); e.location = (MX, MY, 0); e.rotation_euler = (0, 0, math.radians(-90)); col.objects.link(e); return e
+    e = bpy.data.objects.new(name, None); e.location = (MX if col is STAND else MX - 0.07, MY, 0); e.rotation_euler = (0, 0, math.radians(-25)); col.objects.link(e); return e
 CUR[0] = STAND; PAR[0] = group(STAND, "MISS_STAND"); torso(0)
 for s in (-1, 1): capsule("leg", (s * 0.09, 0, 0.05), (s * 0.09, 0, 0.88), 0.065, mc)
-capsule("arm_L", (-0.20, 0, 1.40), (-0.24, -0.12, 1.05), 0.04, mc); capsule("arm_R", (0.20, 0, 1.40), (0.25, -0.20, 1.02), 0.04, mc)
+capsule("arm_L", (-0.20, 0, 1.40), (-0.50, -0.15, 0.80), 0.04, mc); capsule("arm_R", (0.20, 0, 1.40), (0.25, -0.20, 1.02), 0.04, mc)
 chair(0.0, 0.7)                                   # pushed back behind her (toward +X)
 CUR[0] = SIT; PAR[0] = group(SIT, "MISS_SIT"); torso(-0.37); chair(0, 0.0 + 0.0)
 for s in (-1, 1):
     capsule("thigh", (s * 0.09, 0, 0.56), (s * 0.09, -0.42, 0.56), 0.065, mc); capsule("shin", (s * 0.09, -0.42, 0.56), (s * 0.09, -0.42, 0.06), 0.055, mc)
-capsule("arm_L", (-0.20, 0, 1.03), (-0.14, -0.40, 0.80), 0.04, mc); capsule("arm_R", (0.20, 0, 1.03), (0.14, -0.40, 0.80), 0.04, mc)
+capsule("arm_L", (-0.20, 0, 1.03), (-0.45, -0.25, 0.80), 0.04, mc); capsule("arm_R", (0.20, 0, 1.03), (0.14, -0.30, 0.70), 0.04, mc)
 CUR[0] = ROOM; PAR[0] = None
 
 # ---------------- labels (top view only) ----------------
@@ -135,8 +135,8 @@ def label(txt, loc, size=0.3):
     o.data.body = txt; o.data.size = size; o.data.align_x = 'CENTER'; o.name = "LBL_" + txt
     _un(o); link(o, 1.0); o.hide_render = True; return o
 labels = [label("DESK", (DX + 0.1, DY - 0.2, 0.9), 0.2), label("WINDOW (L wall)", (-0.2, WYC + 0.9, 0.1), 0.25),
-          label("MISS", (MX + 0.35, MY, 1.8), 0.2), label("BOX", (DX + 0.45, DY + 0.6, 1.2), 0.15),
-          label("LAMP", (X0 + 0.6, DY + 0.95, 1.2), 0.15), label("SHELVES (behind desk only)", (0, 5.0, 3.3), 0.3),
+          label("MISS", (MX + 0.35, MY, 1.8), 0.2), label("BOX", (DX + 0.5, DY + 0.95, 1.2), 0.15),
+          label("LAMP", (X0 + 0.6, DY + 0.45, 1.2), 0.15), label("SHELVES (behind desk only)", (0, 5.0, 3.3), 0.3),
           label("-> continues to y=22", (0, 7.8, 3.3), 0.3), label("CAMERA SIDE (-Y)", (0, -0.7, 0.1), 0.25)]
 
 # ---------------- lights / cameras ----------------
@@ -152,9 +152,9 @@ def cam(name, loc, target, lens, ortho=None):
     o = bpy.data.objects.new(name, cd); o.location = loc
     o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler(); ROOM.objects.link(o); return o
 C = {"WIDE": cam("CAM_WIDE", (0.5, -3.6, 1.5), (-0.5, 4.0, 1.4), 28),
-     "DESK_STAND": cam("CAM_DESK_STAND", (0.6, -0.9, 1.4), (-0.9, 1.5, 1.15), 40),
-     "DESK_SIT": cam("CAM_DESK_SIT", (0.5, -0.6, 1.25), (-0.9, 1.5, 1.0), 40),
-     "HANDS": cam("CAM_HANDS", (0.0, 0.3, 1.6), (-1.15, 1.4, 0.8), 40),
+     "DESK_STAND": cam("CAM_DESK_STAND", (-0.2, -1.6, 1.4), (-0.8, 1.5, 1.15), 35),
+     "DESK_SIT": cam("CAM_DESK_SIT", (-0.2, -1.2, 1.25), (-0.8, 1.5, 1.0), 35),
+     "HANDS": cam("CAM_HANDS", (-0.1, 0.0, 1.7), (-1.1, 1.2, 0.8), 40),
      "TOP": cam("TOP", (0, 3.5, 40), (0, 3.5, 0), 50, ortho=16.0)}
 C["TOP"].rotation_euler = (0, 0, 0)
 
