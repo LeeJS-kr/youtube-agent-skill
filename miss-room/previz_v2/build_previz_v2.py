@@ -40,7 +40,7 @@ def fade(y): return max(0.04, min(1.0, 1.0 - (y - SH0) / 20.0))
 
 # ---------------- rectangular room X -1.6..1.6, Y -1..22, H 3.0 (front wall omitted) ----------------
 X0, X1, Y0, Y1, H = -1.6, 1.6, -1.0, 22.0, 3.0
-WYC, WW, sill, top = 1.4, 1.2, 1.3, 2.7; zc = (sill + top) / 2          # window on left wall, y 0.8..2.0
+WYC, WW, sill, top = 1.4, 1.2, 1.12, 2.7; zc = (sill + top) / 2          # window on left wall, y 0.8..2.0
 wy0, wy1 = WYC - WW / 2, WYC + WW / 2
 box("wall_left_a", (X0 - 0.05, (Y0 + wy0) / 2, H / 2), (0.1, wy0 - Y0, H), 0.15)
 box("wall_left_below", (X0 - 0.05, WYC, sill / 2), (0.1, WW, sill), 0.15)
