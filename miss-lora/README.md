@@ -5,3 +5,5 @@ Check after training: ribbon left wrist only, hair over mask outer tip, same fac
 
 ## v2 recaption (제승 12-03)
 Model read the wrist ribbon as a SLEEVE ORNAMENT and put it on both arms. Captions now say: plain sleeves with no decoration; a separate loose crimson ribbon tied around the LEFT wrist only; right wrist/sleeve plain. Retrain v2 (continue from miss_zit_v1 checkpoint or fresh, ~600-1000 steps, same settings); test prompts should also say 'plain sleeves, right wrist bare'.
+
+## v3 (제승 12-03): v1-1500 had better OUTFIT consistency, v2 better RIBBON. Captions now describe both explicitly (outfit: long sleeves to wrist, no belt/sash, pencil skirt no slit; ribbon: separate loose ribbon on LEFT wrist only, plain sleeves). Train miss_zit_v3, 1500 steps, same low-VRAM settings as v2 (res 640 + offload), save every 250, test on 1000/1250/1500.
