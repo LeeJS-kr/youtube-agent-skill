@@ -1,0 +1,1 @@
+# Miss LoRA v4 set: 22 imgs, plain gray studio bg, trigger 'mfmiss', studs, left-wrist ribbon only. Excluded f04 (ribbon on wrong wrist), f06 (hair part reversed). Train miss_zit_v4 (res 640 + layer offload, rank 32, lr 1e-4, no flip, caption dropout .05), 1500 steps, save/250; test 1000/1250/1500.
