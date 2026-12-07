@@ -1,7 +1,7 @@
 # Prompts per cut (English for the model; Korean note in parentheses)
 
 Common tail for every FIRST prompt:
-"Keep the room, desk, bookshelves, lighting, camera angle and every object exactly as in the reference image. Add only the woman (Miss) and her hands. Photorealistic, same color grading. Exactly one cardboard archive box, one lid, one banker's lamp. No ribbon spools, no extra objects."
+"Keep the room, desk, bookshelves, lighting, camera angle and every object exactly as in the reference image. Add only the woman (Miss) and her hands. Photorealistic, same color grading. Exactly one cardboard archive box, one lid, one banker's lamp. The case file has no ribbon, string or tie. No ribbon spools, no extra objects."
 
 Common tail for every EDIT:
 "Change only that. Do not change the room, desk, box, lid, lamp, file or stamp."
@@ -21,13 +21,10 @@ FIRST: "Miss stamps the lower-right area of the file with the rectangular wooden
 EDIT-a: "Stamp held level, long side horizontal, 1 cm above the lower-right area of the file."
 EDIT-b: "The file does not move; her left hand holds it still."
 
-## cut4a / cut4b — tie the ribbon (ref_cut4a.jpg, ref_cut4b.jpg, seated)
-FIRST (4a): "Miss, with the stamped file lying flat and upright in front of her, picks up the crimson tie-tape at the middle of the file's right edge. Eyes on the ribbon. [common tail]"
-FIRST (4b): "Same, the ribbon is tied in a bow at the middle of the file's right edge, her fingers finishing the bow. Eyes on the bow."
-EDIT: "The bow is at the file's vertical center, not at the bottom."
+## cut4 — REMOVED (owner 2026-12-07: the file has no ribbon, so no tying / untying scenes)
 
 ## cut5 — put the file into the box (ref_cut5.jpg, standing)
-FIRST: "Miss lowers the tied file into the box with both hands, eyes on the box opening. The lid stays flat on the desk where it is. [common tail]"
+FIRST: "Miss lowers the file into the box with both hands, eyes on the box opening. The lid stays flat on the desk where it is. [common tail]"
 EDIT: "Only one box; do not move or duplicate the lid."
 
 ## cut6 — carry the box to the shelves (ref_cut6.jpg, wide, back view)

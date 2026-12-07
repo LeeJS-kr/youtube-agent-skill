@@ -19,4 +19,5 @@ Prop / room layout is FIXED by the 3D layers. Seedream should only add Miss (and
 - Lamp: back-left on desk, her right of the file. Box: beside the lamp, against the wall; its lid lies flat in FRONT of the box, upside down, and never moves once placed.
 - Portrait (vertical) file directly in front of Miss. Rectangular wooden stamp rests in front of the lamp, level with the file's top edge.
 - Only ONE box, ONE lid, ONE lamp switch (bead knob on the lamp base, no chain/cord), NO ribbon roll / thread spool on the desk.
+- The case file has NO ribbon/tie (2026-12-07); there are no tying or untying cuts. ref_cut2-7 images are older renders that may still show a ribbon: re-render before use.
 - Gaze rule: Miss looks at what she is working on.
