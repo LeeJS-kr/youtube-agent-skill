@@ -25,23 +25,23 @@
   1067
  ],
  "mannequin_bbox_px": [
-  724,
+  775,
   496,
   1048,
   1095
  ],
  "bent_head_top_height_m": 1.542,
  "right_hand_on_file_px": [
-  736,
-  671
+  788,
+  664
  ],
  "left_hand_on_desk_px": [
   880,
   803
  ],
- "file_top_px": [
-  743,
-  664
+ "held_file_center_px": [
+  752,
+  640
  ],
  "scale_at_her_position": {
   "floor_px": [
