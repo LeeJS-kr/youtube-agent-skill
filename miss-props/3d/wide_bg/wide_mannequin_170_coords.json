@@ -1,0 +1,82 @@
+{
+ "image": [
+  1920,
+  1080
+ ],
+ "miss_height_cm": 170.0,
+ "head_top_px": [
+  868,
+  479
+ ],
+ "head_center_px": [
+  868,
+  523
+ ],
+ "lowest_foot_px": [
+  985,
+  1096
+ ],
+ "foot_L_px": [
+  980,
+  1093
+ ],
+ "foot_R_px": [
+  983,
+  1067
+ ],
+ "mannequin_bbox_px": [
+  775,
+  479,
+  1049,
+  1096
+ ],
+ "bent_head_top_height_m": 1.589,
+ "right_hand_on_file_px": [
+  788,
+  664
+ ],
+ "left_hand_on_desk_px": [
+  880,
+  803
+ ],
+ "held_file_center_px": [
+  752,
+  640
+ ],
+ "scale_at_her_position": {
+  "floor_px": [
+   1001,
+   1080
+  ],
+  "desk_height_76cm_px": [
+   1001,
+   793
+  ],
+  "upright_px": [
+   1001,
+   436
+  ],
+  "upright_height_px": 644,
+  "desk_height_px": 287,
+  "ratio_miss_to_desk_height": 2.244
+ },
+ "desk_top_corners_px": {
+  "near_open": [
+   868,
+   941
+  ],
+  "far_open": [
+   947,
+   749
+  ],
+  "near_wall": [
+   359,
+   933
+  ],
+  "far_wall": [
+   663,
+   746
+  ]
+ },
+ "note": "pixel origin = top-left"
+}
