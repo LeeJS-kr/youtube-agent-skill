@@ -6,19 +6,19 @@
  "lamp_on": true,
  "points_px": {
   "right_hand_on_stamp": [
-   1331,
-   325
+   1327,
+   359
   ],
   "left_hand_on_file": [
    1364,
    786
   ],
   "stamp": [
-   1134,
-   415
+   1132,
+   447
   ]
  },
- "miss_height_cm": 165,
+ "miss_height_cm": 170,
  "camera": {
   "pos": [
    -0.98,
