@@ -1,0 +1,26 @@
+{
+ "image": [
+  1920,
+  1080
+ ],
+ "lamp_on": true,
+ "points_px": {
+  "right_hand": [
+   1225,
+   226
+  ],
+  "file_center": [
+   869,
+   396
+  ]
+ },
+ "miss_height_cm": 165,
+ "camera": {
+  "pos": [
+   -0.8,
+   1.07,
+   1.8
+  ],
+  "lens_mm": 50.0
+ }
+}

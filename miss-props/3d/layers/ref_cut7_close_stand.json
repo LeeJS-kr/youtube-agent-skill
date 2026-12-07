@@ -1,0 +1,26 @@
+{
+ "image": [
+  1920,
+  1080
+ ],
+ "lamp_on": false,
+ "points_px": {
+  "right_hand_on_knob": [
+   1047,
+   439
+  ],
+  "knob": [
+   875,
+   561
+  ]
+ },
+ "miss_height_cm": 165,
+ "camera": {
+  "pos": [
+   -0.8,
+   0.62,
+   1.48
+  ],
+  "lens_mm": 44.0
+ }
+}
