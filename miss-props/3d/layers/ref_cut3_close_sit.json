@@ -6,25 +6,25 @@
  "lamp_on": true,
  "points_px": {
   "right_hand_on_stamp": [
-   1327,
-   359
+   1277,
+   301
   ],
   "left_hand_on_file": [
-   1364,
-   786
+   1308,
+   642
   ],
   "stamp": [
-   1132,
-   447
+   1118,
+   375
   ]
  },
  "miss_height_cm": 170,
  "camera": {
   "pos": [
    -0.98,
-   0.52,
-   1.62
+   0.34,
+   1.74
   ],
-  "lens_mm": 48.0
+  "lens_mm": 46.0
  }
 }
