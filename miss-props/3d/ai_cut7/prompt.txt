@@ -1,7 +1,9 @@
-Image 1 is the layout. Image 2 is Miss (the woman). Image 3 is the file label.
+Image 1 is the layout. Image 2 is Miss (the woman). Image 3 is the file label. Image 4 shows the box and its lid.
 
 Turn image 1 into a real photograph. Replace the gray mannequin with the woman from image 2: same face, hair and clothes as image 2. She stands at the desk and turns off the desk lamp with her right hand, her fingers on the small brass knob on the lamp base, where the mannequin's hand is. Her eyes look at the lamp.
 
 Keep the camera angle, the framing, and the position, size and angle of every object exactly as in image 1. Rebuild the surfaces with real-world detail: old paper and cardboard with light creases and faint stains, old plaster, aged wood. Dim warm night, low-key light, deep shadows, no extra windows or lights. No ribbon or string on the file. 
 
 The lamp is already off. The warm moonlight from the window stays the same as before, not blue. The label on the file reads exactly "사건기록", in the brush lettering of image 3, and the small red rectangular stamp on it reads exactly "미결". Do not add any other text.
+
+The box (see image 4) is a rigid archive storage box with a SEPARATE lift-off lid, like a large shoebox lid with short sides. It is not a shipping carton: it has no folding flaps and no tape, the walls end in a clean straight rim, and there is an oval hand hole in the short side. The lid is off and lies upside down on the desk next to the box, exactly where it is in image 1.
