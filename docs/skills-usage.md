@@ -29,3 +29,10 @@ description: 설치·추천 스킬과 작업 단계별 자동 사용 규칙 (제
 | 경쟁 채널 공개 지표(YOUTUBE_API_KEY 필요, 무료) | skills/youtube-analytics |
 | Remotion 자막(롱폼) | skills/remotion-captions |
 미설치(이유): OpenMontage(AGPL, 참고용), Youtube-clipper, seedance-prompt-skill, Blender 패키지, keyword-research, CSV Data Summarizer — 필요한 단계가 오면 그때 설치 제안.
+
+## 12-16 추가 (제승 "넣어")
+| 작업 단계 | 폴더 | 출처 |
+|---|---|---|
+| 이미지·영상 프롬프트의 샷·조명·렌즈·색 설계(미스 컷, 썸네일) | skills/cinematography | fal-ai-community/skills (MIT). 본문의 genmedia/fal 유료 실행은 쓰지 않고 지침만 사용 |
+| 롱폼 대본 구조·인물·플롯 점검 | skills/fiction-workshop, skills/story-structure | rhavekost/author-toolkit (MIT) |
+미설치: jamditis/claude-skills-journalism(source-verification 등)과 bybren-llc/story-systems-template — 스킬 파일 경로를 확인하지 못함. 필요 시 저장소 직접 확인 후 추가.
